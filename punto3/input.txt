@@ -1,0 +1,7 @@
+sqrt(2)
+sqrt(9)
+sqrt(25)
+sqrt(0)
+sqrt(49)
+sqrt(1)
+sqrt 12
